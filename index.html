@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aprende el abecedario en lengua de señas de forma interactiva"
+    />
+    <title>ABC Señas</title>
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-content">
+        <h1>🤟 Aprende Lengua de Señas</h1>
+        <div class="navbar-stats">
+          <div class="stat-item">
+            <span> Progreso:</span>
+            <span class="stat-value" id="progress-count">0/27</span>
+          </div>
+          <div class="stat-item">
+            <span> Nivel:</span>
+            <span class="stat-value" id="level-display">Principiante</span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="container">
+      <div class="main-grid">
+        <!-- ÁREA DE VISUALIZACIÓN -->
+        <section class="display-section">
+          <div class="display-header">
+            <h2>Letra Seleccionada</h2>
+            <div id="selected-letter-display" class="selected-letter hidden">
+              A
+            </div>
+          </div>
+
+          <div class="display-content" id="display-content">
+            <div class="placeholder" id="placeholder">
+              <div class="placeholder-icon">👈</div>
+              <p>Selecciona una letra del teclado para comenzar</p>
+            </div>
+            <img id="sign-image" class="sign-media hidden" alt="Seña" />
+            <video
+              id="sign-video"
+              class="sign-media hidden"
+              autoplay
+              loop
+              muted
+            ></video>
+          </div>
+
+          <div class="controls">
+            <button class="btn btn-primary" id="practice-btn" disabled>
+              <span>🎯</span>
+              Practicar con Guante
+            </button>
+            <button class="btn btn-secondary" id="mark-learned-btn" disabled>
+              <span>✓</span>
+              Marcar como Aprendida
+            </button>
+          </div>
+
+          <div id="status-area" class="hidden"></div>
+        </section>
+
+        <!-- SECCIÓN DE TECLADO -->
+        <section class="keyboard-section">
+          <div class="keyboard-header">
+            <h2>Abecedario</h2>
+            <p>
+              Haz clic en cualquier letra para ver su representación en lengua
+              de señas
+            </p>
+          </div>
+          <div class="keyboard-grid" id="keyboard"></div>
+        </section>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>
+        &copy; 2025 Escuelas de Formación de Tecnólogos Todos los derechos
+        reservados.
+      </p>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
